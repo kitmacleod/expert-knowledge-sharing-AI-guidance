@@ -90,7 +90,7 @@ expert-knowledge-sharing/
 ## Quick start: Option B
 
 1. In Microsoft 365 Copilot, create a new agent with Agent Builder if available in your tenant.
-2. Copy the complete contents of `RUNTIME-INSTRUCTIONS.md` into the agent instructions.
+2. Copy the complete contents of `RUNTIME-INSTRUCTIONS.md` into the agent instructions. At about 9,400 characters it is over Agent Builder's 8,000-character limit, so shorten it first or use Option A.
 3. Use `AGENT-CONFIGURATION.md` for the proposed name and description.
 4. Add the starters in `CONVERSATION-STARTERS.md` where the product permits.
 5. Test the cases in `evaluation/ACCEPTANCE-TESTS.md` before sharing the agent.

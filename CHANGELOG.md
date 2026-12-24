@@ -4,6 +4,15 @@ All notable changes to this project are documented here.
 
 The project uses semantic versioning. Versions before 1.0 are experimental.
 
+## [Unreleased]
+
+### Fixed
+
+- Moved the package files to the top level, so the paths in the README work.
+- Removed the inner README, which nearly repeated the main one.
+- Removed the inner licence note, which said no licence was granted. The repository uses the MIT licence.
+- Noted that the runtime instructions are over the 8,000-character limit for Agent Builder.
+
 ## [0.1.0] - 2026-11-08
 
 ### Added

@@ -1,5 +1,7 @@
 # Expert Knowledge Sharing
 
+> **This repository has been replaced.** Use the shorter, newer guide: [Capture what an experienced colleague knows](https://kitmacleod.github.io/ai-guidance/guides/share-experience/). This version stays here for reference and won't be updated.
+
 **Version 0.1.0 | Experimental prototype**
 
 A lightweight, reusable method for using conversational LLMs to help experienced colleagues share useful experience-dependent knowledge with others.
